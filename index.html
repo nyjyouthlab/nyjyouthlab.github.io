@@ -77,6 +77,7 @@ h1{font-size:clamp(34px,6vw,60px);line-height:1.22;font-weight:800;letter-spacin
 /* 참여, 바닥글 */
 #join .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 64px}
 .box{background:var(--sun);color:#10292b;padding:28px}.box b{display:block;font-size:22px;margin-bottom:4px}
+.mail{display:block;width:fit-content;margin-top:14px;font-size:20px;font-weight:700;text-underline-offset:5px;overflow-wrap:anywhere}.mail:focus-visible{outline-color:#10292b}
 @media(max-width:760px){#join .in{grid-template-columns:minmax(0,1fr)}}
 footer{border-top:1px solid var(--line);padding:36px max(5vw,20px) 48px;color:var(--sub);font-size:15px}
 footer .logo{color:var(--ink);display:inline-block;padding-top:0;width:auto}
@@ -163,8 +164,7 @@ footer .logo{color:var(--ink);display:inline-block;padding-top:0;width:auto}
 
 <section class="band" id="join"><div class="in">
 <div><h2>함께 만들어갈 사람들을 찾습니다</h2><p class="lead">누군가 만들어 놓은 틀에 참여하는 조직이 아닙니다. 함께할 사람들이 모여 필요성을 논의하고, 운영 방식과 방향을 직접 만들어갑니다.</p></div>
-<!-- 문의처가 정해지면 아래 상자의 내용을 바꾸세요 -->
-<div class="box"><b>문의처를 준비하고 있습니다</b>연락받을 이메일과 신청 방법을 곧 안내하겠습니다.</div>
+<div class="box"><b>이메일로 연락해 주세요</b>함께하고 싶거나 궁금한 점이 있으면 편하게 보내 주세요.<a class="mail" href="mailto:nyjyouthlab@gmail.com">nyjyouthlab@gmail.com</a></div>
 </div></section>
 </main>
 
