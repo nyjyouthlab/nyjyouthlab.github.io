@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>남양주청년정책연구소</title>
+<meta name="description" content="남양주의 정책이 청년의 삶에 긍정적인 영향을 주는지 살피고 대안을 제안하는 민간 연구소">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="남양주청년정책연구소">
+<meta property="og:description" content="청년정책의 당사자에서, 청년정책의 주체로">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230b5e63'/%3E%3Ccircle cx='16' cy='18' r='8' fill='%23ff8a3d'/%3E%3Cpath d='M0 20h32v6a6 6 0 0 1-6 6H6a6 6 0 0 1-6-6z' fill='%233aa79f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0a2426);--ink:light-dark(#10292b,#eef7f5);--sub:light-dark(#47605f,#b3cbc8);--line:light-dark(#cfdedc,#29494a);--teal:#0b5e63;--soft:light-dark(#dff3ef,#103436);--sun:#ff8a3d;--link:light-dark(#0b5e63,#7fdcd2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Pretendard,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd{margin:0;padding:0}ul,ol{list-style:none}
+h2{font-size:clamp(30px,4.6vw,44px);line-height:1.2;font-weight:800;letter-spacing:-.03em}
+h3{font-size:24px;line-height:1.3;font-weight:800;letter-spacing:-.02em}
+a{color:inherit}a:focus-visible,summary:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.band{padding:clamp(56px,8vw,104px) max(5vw,20px)}.in{max-width:1180px;margin:auto}
+.lead{margin-top:16px;color:var(--sub);max-width:36em}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* 상단 메뉴 */
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:0 max(5vw,20px)}
+header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between}
+.logo{font-weight:900;font-size:22px;letter-spacing:-.045em;text-decoration:none;padding:12px 0;line-height:1.3}
+nav{display:flex;gap:4px;margin:0 -12px}
+nav a{text-decoration:none;font-weight:600;padding:9px 12px;min-height:44px}
+nav a:hover{color:var(--link);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+@media(max-width:640px){.logo{width:100%;padding:12px 0 2px}nav{width:calc(100% + 24px);justify-content:space-between}nav a{font-size:16px}}
+
+/* 첫 화면 */
+.hero{position:relative;background:var(--teal);color:#fff;min-height:min(760px,88vh);padding:clamp(48px,7vw,88px) max(5vw,20px) 330px;overflow:hidden}
+.hero svg{position:absolute;left:0;bottom:0;width:100%;height:440px;display:block}
+.hero .in{position:relative;z-index:1}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.22;font-weight:800;letter-spacing:-.035em;max-width:13em;text-wrap:balance}
+.hero p{font-size:18px;margin-top:20px;max-width:32em}
+@media(max-width:640px){.hero{padding-bottom:270px;min-height:0}.hero svg{height:340px}}
+
+/* 소개 */
+#about .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 64px}
+#about p{margin-bottom:16px}
+.val{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 40px;margin-top:24px}
+.val div{border-top:2px solid var(--ink);padding-top:16px}.val dt{font-size:24px;font-weight:800;color:var(--link)}
+@media(max-width:760px){.val,#about .in{grid-template-columns:minmax(0,1fr)}}
+
+/* 활동 */
+#work{background:var(--soft)}
+.do{margin-top:40px;border-top:2px solid var(--ink)}
+.do li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px 32px;padding:28px 0;border-bottom:1px solid var(--line)}
+.scope{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);margin-top:18px;color:#fff}
+.scope div{background:var(--teal);padding:18px 20px}.scope div:first-child{background:var(--sun);color:#10292b}
+.scope b{display:block;font-size:19px}
+.do ul{list-style:disc;padding-left:1.2em}.do ul li{display:list-item;border:0;padding:3px 0}
+@media(max-width:640px){.do li,.scope{grid-template-columns:minmax(0,1fr)}}
+
+/* 칼럼 */
+.posts{margin-top:36px;border-top:2px solid var(--ink)}
+.posts details{border-bottom:1px solid var(--line)}
+.posts summary{cursor:pointer;padding:22px 0;font-size:20px;font-weight:700}
+.posts small{display:block;font-size:15px;font-weight:400;color:var(--sub)}
+.posts details p{max-width:38em;margin-bottom:18px}
+.none{padding:36px 0;border-bottom:1px solid var(--line)}.none b{font-size:22px}
+
+/* 모임 */
+#meet{background:var(--teal);color:#fff}
+.when{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 64px;margin-top:40px}
+.when dt{font-size:18px}.when dd{border-top:2px solid #fff;margin-top:12px;padding-top:16px}
+.when b{display:block;font-size:clamp(28px,4.4vw,42px);line-height:1.25;letter-spacing:-.03em;color:#ffc27a}
+@media(max-width:640px){.when{grid-template-columns:minmax(0,1fr)}}
+
+/* 참여, 바닥글 */
+#join .in{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 64px}
+.box{background:var(--sun);color:#10292b;padding:28px}.box b{display:block;font-size:22px;margin-bottom:4px}
+@media(max-width:760px){#join .in{grid-template-columns:minmax(0,1fr)}}
+footer{border-top:1px solid var(--line);padding:36px max(5vw,20px) 48px;color:var(--sub);font-size:15px}
+footer .logo{color:var(--ink);display:inline-block;padding-top:0;width:auto}
+</style>
+</head>
+<body>
+
+<header><div class="in">
+<a class="logo" href="#top">남양주청년정책연구소</a>
+<nav aria-label="주메뉴"><a href="#about">소개</a><a href="#work">활동</a><a href="#column">칼럼</a><a href="#meet">모임</a><a href="#join">참여</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero">
+<div class="in">
+<h1>남양주 정책이 청년의 삶에 긍정적인 영향을 주는가?</h1>
+<p>남양주청년정책연구소는 이 질문에서 출발했습니다. 청년정책의 당사자에서, 청년정책의 주체로 나아갑니다.</p>
+</div>
+<svg viewBox="0 0 1440 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b5e63"/><stop offset=".45" stop-color="#2f9c96"/><stop offset=".7" stop-color="#ffd08f"/></linearGradient>
+<linearGradient id="riv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".45" stop-color="#3aa79f"/><stop offset="1" stop-color="#0d6a6d"/></linearGradient>
+</defs>
+<rect width="1440" height="440" fill="url(#sky)"/>
+<circle cx="800" cy="214" r="112" fill="#ffb45e" opacity=".35"/><circle cx="800" cy="214" r="74" fill="#ff8a3d"/>
+<path d="M0 236C120 170 220 176 330 214S520 150 640 208 860 240 960 200 1180 132 1290 178 1400 210 1440 196V300H0Z" fill="#63b5aa"/>
+<path d="M0 262C140 214 260 210 400 250S640 268 760 262 1010 252 1120 222 1330 206 1440 244V310H0Z" fill="#2a8784"/>
+<rect y="282" width="1440" height="158" fill="url(#riv)"/>
+<g fill="#ffe2b5"><rect x="742" y="292" width="116" height="5" rx="2.5"/><rect x="716" y="308" width="150" height="5" rx="2.5"/><rect x="760" y="326" width="96" height="5" rx="2.5"/><rect x="730" y="347" width="140" height="5" rx="2.5" opacity=".7"/></g>
+<g fill="#14595c"><path d="M930 284V224h38v60zM974 284V196h42v88zM1022 284V212h36v72zM1064 284V236h48v48z"/></g>
+<g fill="#ffd08f"><path d="M938 234h8v8h-8zM952 250h8v8h-8zM982 208h8v8h-8zM998 224h8v8h-8zM982 244h8v8h-8zM1030 224h8v8h-8zM1044 246h8v8h-8zM1074 248h8v8h-8zM1094 260h8v8h-8z"/></g>
+<path d="M880 290C1000 274 1220 270 1440 280V330C1260 326 1060 312 880 290Z" fill="#0f5053"/>
+<path d="M0 330C150 300 330 316 470 352S640 412 700 440H0Z" fill="#0a4347"/>
+<path d="M1440 372C1300 352 1140 378 1040 440H1440Z" fill="#0a4347"/>
+<g fill="#062f33">
+<circle cx="560" cy="318" r="11"/><path d="M546 372V346a14 14 0 0 1 28 0v26l-4 34h-8l-2-28-2 28h-8z"/>
+<circle cx="600" cy="326" r="11"/><path d="M586 380V354a14 14 0 0 1 28 0v26l-4 34h-8l-2-28-2 28h-8z"/>
+<circle cx="520" cy="306" r="11"/><path d="M506 360V334a14 14 0 0 1 28 0v26l-4 34h-8l-2-28-2 28h-8z"/>
+</g>
+</svg>
+</section>
+
+<section class="band" id="about"><div class="in">
+<h2>청년은 정책의 수혜자를 넘어 주체입니다</h2>
+<div>
+<p>청년정책은 청년의 삶과 지역사회의 미래에 직접 영향을 줍니다. 그래서 청년의 목소리가 충분히 반영되는지, 정책이 실제로 필요한 변화를 만드는지 계속 살펴야 합니다.</p>
+<p>남양주시에도 청년 참여를 위한 제도적 기반이 있습니다. 하지만 꾸준한 모니터링과 실효성 평가, 대안 제시 같은 민간의 상시 활동에는 아직 공백이 있습니다.</p>
+<p>남양주청년정책연구소는 행정의 공식 거버넌스와 별개로, 청년 당사자들이 자발적으로 참여하고 운영합니다. 청년의 경험과 현장의 목소리를 바탕으로 남양주 청년정책의 발전과 제도 개선을 꾀합니다.</p>
+</div>
+<dl class="val">
+<div><dt>독립성</dt><dd>행정과 특정 이해관계에 매이지 않는 민간 운영 구조를 지향합니다.</dd></div>
+<div><dt>당사자성</dt><dd>청년 당사자 한 사람 한 사람의 경험과 의견을 중심에 둡니다.</dd></div>
+<div><dt>공공성</dt><dd>특정 집단의 이해를 넘어 지역 청년 전체의 권익과 삶의 질 향상을 추구합니다.</dd></div>
+</dl>
+</div></section>
+
+<section class="band" id="work"><div class="in">
+<h2>세 가지 일을 합니다</h2>
+<ul class="do">
+<li><h3>청년정책 모니터링 및 평가</h3><div><ul>
+<li>남양주시 청년정책과 관련 사업의 추진 현황 점검</li><li>정책 접근성, 실효성, 청년 체감도 조사</li><li>정책 이행과 성과를 담은 정기 모니터링 보고서 발간</li></ul>
+<div class="scope"><div><b>청년담당관</b>먼저 살펴봅니다</div><div><b>시 전 부서</b>청년의 삶과 맞닿은 사업까지 확인합니다</div></div></div></li>
+<li><h3>제도 개선 및 정책 연구</h3><ul>
+<li>청년 관련 조례와 제도 검토</li><li>현행 정책의 사각지대와 개선 과제 발굴</li><li>청년 당사자 관점의 정책 연구와 개선안 마련</li></ul></li>
+<li><h3>정책 제안 및 자문</h3><ul>
+<li>지역 청년의 수요를 반영한 신규 정책 발굴</li><li>남양주시와 유관기관 대상 정책 제안</li><li>청년정책 관련 사업과 제도에 대한 민간 자문</li></ul></li>
+</ul>
+</div></section>
+
+<section class="band" id="column"><div class="in">
+<h2>이달의 칼럼</h2>
+<p class="lead">구성원이 돌아가며 한 달에 한 편씩 정책 칼럼을 씁니다.</p>
+<div class="posts" id="posts"><div class="none"><b>첫 칼럼을 준비하고 있습니다</b><p>글이 완성되면 이곳에 올립니다.</p></div></div>
+</div></section>
+
+<section class="band" id="meet"><div class="in">
+<h2>꾸준히 만납니다</h2>
+<dl class="when">
+<div><dt>온라인 정기 모임</dt><dd><b>매월 첫째 월요일 저녁</b>한 달에 한 번 온라인으로 모입니다.</dd></div>
+<div><dt>오프라인 정기 모임</dt><dd><b>분기에 한 번</b>분기마다 직접 만납니다.</dd></div>
+</dl>
+<p style="margin-top:36px">모임에서 나눈 이야기는 구글독스 회의록으로 기록하고 보관합니다.</p>
+</div></section>
+
+<section class="band" id="join"><div class="in">
+<div><h2>함께 만들어갈 사람들을 찾습니다</h2><p class="lead">누군가 만들어 놓은 틀에 참여하는 조직이 아닙니다. 함께할 사람들이 모여 필요성을 논의하고, 운영 방식과 방향을 직접 만들어갑니다.</p></div>
+<!-- 문의처가 정해지면 아래 상자의 내용을 바꾸세요 -->
+<div class="box"><b>문의처를 준비하고 있습니다</b>연락받을 이메일과 신청 방법을 곧 안내하겠습니다.</div>
+</div></section>
+</main>
+
+<footer><div class="in"><a class="logo" href="#top">남양주청년정책연구소</a>
+<p>청년정책의 당사자에서, 청년정책의 주체로</p></div></footer>
+
+<script>
+{
+// 칼럼 추가: 아래 목록 맨 위에 한 줄씩 넣으면 됩니다. 문단은 body 안에서 쉼표로 나눕니다.
+// {title:"제목", author:"이름", date:"2027.01", body:["첫 문단","둘째 문단"]},
+const posts=[
+];
+const box=document.getElementById('posts');
+const el=(t,s)=>{const e=document.createElement(t);e.textContent=s;return e};
+if(posts.length)box.replaceChildren(...posts.map(p=>{
+  const d=document.createElement('details'),s=el('summary',p.title);
+  s.append(el('small',p.author+' · '+p.date));d.append(s,...p.body.map(x=>el('p',x)));return d}));
+}
+</script>
+</body>
+</html>
